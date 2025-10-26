@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>جداول الحصص - قسم الإعلام الآلي</title>
+    <style>
+        /* تنسيقات الجداول */
+        .schedule-table {
+            background: white;
+            margin: 30px 0;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-right: 5px solid #3498db;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 16px;
+            direction: rtl;
+        }
+
+        th {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 15px 10px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #2980b9;
+            font-size: 18px;
+        }
+
+        td {
+            padding: 12px 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+            transition: all 0.3s ease;
+            font-size: 16px;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        tr:hover {
+            background: #e3f2fd;
+        }
+
+        td:hover {
+            background: #bbdefb;
+        }
+
+        thead th {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            font-size: 17px;
+        }
+
+        .day-cell {
+            background: #2c3e50 !important;
+            color: white;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        /* تنسيقات العناوين المحسنة */
+        header h1 {
+            color: #2c3e50;
+            margin: 0;
+            font-size: 2.8em;
+            text-align: center;
+            background: linear-gradient(135deg, #3498db, #9b59b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 15px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.15);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        #tables h2 {
+            text-align: center;
+            color: white;
+            font-size: 2.4em;
+            margin: 40px 0;
+            background: linear-gradient(135deg, #e74c3c, #e67e22);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 20px;
+            font-weight: bold;
+            text-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+            border: 3px solid white;
+            border-radius: 15px;
+            background-color: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .schedule-table h3 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2em;
+            background: linear-gradient(135deg, #2ecc71, #3498db);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 15px;
+            border: 3px solid #3498db;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>جداول الحصص</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="schedule.html">جداول الحصص</a>
+            <a href="students.html">معلومات الطلاب</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tables">
+            <h2>جداول فصائل الإعلام الآلي</h2>
+            
+            <!-- جدول فصيلة 251 -->
+            <div class="schedule-table">
+                <h3>فصيلة 251</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>8:00 - 10:00</th>
+                            <th>10:00 - 12:00</th>
+                            <th>13:00 - 15:00</th>
+                            <th>15:00 - 16:00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="day-cell">الأحد</td>
+                            <td>برمجة </td>
+                            <td>قواعد بيانات</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الاثنين</td>
+                            <td>هيكلة مادية</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>قواعد بيانات</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الثلاثاء</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>قواعد بيانات</td>
+                            <td>برمجة </td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الأربعاء</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الخميس</td>
+                            <td>هيكلة مادية</td>
+                            <td>قواعد بيانات</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>---</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- جدول فصيلة 252 -->
+            <div class="schedule-table">
+                <h3>فصيلة 252</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>8:00 - 10:00</th>
+                            <th>10:00 - 12:00</th>
+                            <th>13:00 - 15:00</th>
+                            <th>15:00 - 16:00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="day-cell">الأحد</td>
+                            <td>هيكلة مادية</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الاثنين</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>قواعد بيانات</td>
+                            <td>برمجة </td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الثلاثاء</td>
+                            <td>قواعد بيانات</td>
+                            <td>هيكلة مادية</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الأربعاء</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>هيكلة مادية</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الخميس</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>قواعد بيانات</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>---</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- جدول فصيلة 253 -->
+            <div class="schedule-table">
+                <h3>فصيلة 253</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>8:00 - 10:00</th>
+                            <th>10:00 - 12:00</th>
+                            <th>13:00 - 15:00</th>
+                            <th>15:00 - 16:00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="day-cell">الأحد</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>برمجة </td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الاثنين</td>
+                            <td>قواعد بيانات</td>
+                            <td>هيكلة مادية</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الثلاثاء</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>قواعد بيانات</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الأربعاء</td>
+                            <td>هيكلة مادية</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الخميس</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>قواعد بيانات</td>
+                            <td>هيكلة مادية</td>
+                            <td>---</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- جدول فصيلة 254 -->
+            <div class="schedule-table">
+                <h3>فصيلة 254</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>8:00 - 10:00</th>
+                            <th>10:00 - 12:00</th>
+                            <th>13:00 - 15:00</th>
+                            <th>15:00 - 16:00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="day-cell">الأحد</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>برمجة </td>
+                            <td>هيكلة مادية</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الاثنين</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>قواعد بيانات</td>
+                            <td>برمجة </td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الثلاثاء</td>
+                            <td>هيكلة مادية</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>أنظمة تشغيل</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الأربعاء</td>
+                            <td>قواعد بيانات</td>
+                            <td>هيكلة مادية</td>
+                            <td>شبكات الحاسوب</td>
+                            <td>---</td>
+                        </tr>
+                        <tr>
+                            <td class="day-cell">الخميس</td>
+                            <td>برمجة </td>
+                            <td>أنظمة تشغيل</td>
+                            <td>قواعد بيانات</td>
+                            <td>---</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+    background-color: #87CEEB;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2E86C1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+section {
+    background:white ;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.classes-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.class-item {
+    background: #3498db;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 2px solid #2980b9;
+    text-align: center;
+    min-width: 80px;  
+    
+#tables {
+    padding: 20px;
+}
+
+.schedule-table {
+    background: white;
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-right: 5px solid #3498db;
+}
+
+.schedule-table h3 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 15px 10px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #2980b9;
+}
+
+td {
+    padding: 12px 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+tr:hover {
+    background: #e3f2fd;
+}
+
+td:hover {
+    background: #bbdefb;
+    transform: scale(1.02);
+}
+
+td strong {
+    color: #2c3e50;
+}
+
+thead th {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    font-size: 17px;
+}
+/* تحسينات إضافية */
+.schedule-table {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.schedule-table:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* تلوين المواد */
+td:contains("برمجة") { background: #e8f5e8 !important; 
+    
+}
+
+td:contains("ويب") 
+{ background: #e3f2fd !important; }
+td:contains("شبكات") 
+{ background: #fff3e0 !important; }
+td:contains("قواعد")
+{ background: #fce4ec !important; }
+td:contains("أنظمة") 
+{ background: #e8eaf6 !important;
+
+    
+}

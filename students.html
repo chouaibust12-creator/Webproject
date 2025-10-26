@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>استمارة الطالب - قسم الإعلام الآلي</title>
+    <style>
+        /* تنسيقات استمارة الطالب */
+        .student-form-container {
+            background: white;
+            margin: 20px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 1000px;
+        }
+
+        .form-title {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.2em;
+            background: linear-gradient(135deg, #3498db, #9b59b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 15px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .photo-section {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 2px dashed #3498db;
+        }
+
+        .student-photo {
+            width: 200px;
+            height: 250px;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border: 2px solid #3498db;
+            border-radius: 10px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .upload-btn {
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .upload-btn:hover {
+            background: #2980b9;
+        }
+
+        .form-section {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-right: 4px solid #3498db;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .achievements-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .achievements-list li {
+            background: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .add-achievement {
+            background: #2ecc71;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .add-achievement:hover {
+            background: #27ae60;
+        }
+
+        .absence-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #e74c3c;
+            border-right: 4px solid #e74c3c;
+        }
+
+        .absence-date {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .absence-reason {
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto 0;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+        }
+
+        /* تنسيقات للعناوين */
+        header h1 {
+            color: #2c3e50;
+            margin: 0;
+            font-size: 2.8em;
+            text-align: center;
+            background: linear-gradient(135deg, #3498db, #9b59b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            padding: 15px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.15);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <script src="script.js"></script>
+</body>
+</html>
+    <header>
+        <h1>استمارة معلومات الطالب</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="schedule.html">جداول الحصص</a>
+            <a href="students.html">معلومات الطلاب</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="student-form">
+            <div class="student-form-container">
+                <h2 class="form-title">📋 استمارة البيانات الشخصية للطالب</h2>
+                
+                <div class="form-grid">
+                    <!-- قسم الصورة -->
+                    <div class="photo-section">
+                        <div class="student-photo">
+                            [صورة الطالب]
+                            <br>
+                            200x250 px
+                        </div>
+                        <button class="upload-btn">رفع صورة</button>
+                        <p style="color: #666; margin-top: 10px; font-size: 14px;">
+                            الصيغ المسموحة: JPG, PNG
+                        </p>
+                    </div>
+
+                    <!-- قسم المعلومات الأساسية -->
+                    <div class="form-section">
+                        <h3 class="section-title">المعلومات الشخصية</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">الاسم:</label>
+                                <input type="text" id="firstName" placeholder="أدخل الاسم">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">اللقب:</label>
+                                <input type="text" id="lastName" placeholder="أدخل اللقب">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="studentId">رقم التسجيل:</label>
+                                <input type="text" id="studentId" placeholder="رقم التسجيل">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="class">الفصيلة:</label>
+                                <select id="class">
+                                    <option value="">اختر الفصيلة</option>
+                                    <option value="251">فصيلة 251</option>
+                                    <option value="252">فصيلة 252</option>
+                                    <option value="253">فصيلة 253</option>
+                                    <option value="254">فصيلة 254</option>
+                                    <option value="255">فصيلة 255</option>
+                                    <option value="256">فصيلة 256</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="birthDate">تاريخ الميلاد:</label>
+                                <input type="date" id="birthDate">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف:</label>
+                                <input type="tel" id="phone" placeholder="05xxxxxxxx">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني:</label>
+                            <input type="email" id="email" placeholder="example@univ.dz">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قسم الإنجازات -->
+                <div class="form-section">
+                    <h3 class="section-title">الإنجازات الأكاديمية</h3>
+                    
+                    <div class="form-group">
+                        <label for="achievements">الإنجازات والمشاريع:</label>
+                        <textarea id="achievements" placeholder="اكتب إنجازاتك ومشاريعك الأكاديمية..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skills">المهارات التقنية:</label>
+                        <input type="text" id="skills" placeholder="مثال: Java, HTML, CSS, Python, SQL...">
+                    </div>
+
+                    <div class="form-group">
+                        <label>الإنجازات المضافة:</label>
+                        <ul class="achievements-list">
+                            <li>مشروع تطبيق ويب لنظام إدارة المكتبة</li>
+                            <li>مشاركة في مسابقة البرمجة الجامعية</li>
+                            <li>شهادة في قواعد البيانات</li>
+                        </ul>
+                        <button class="add-achievement">+ إضافة إنجاز جديد</button>
+                    </div>
+                </div>
+
+                <!-- قسم الغيابات -->
+                <div class="form-section">
+                    <h3 class="section-title">سجل الغيابات</h3>
+                    
+                    <div class="form-group">
+                        <label for="totalAbsences">إجمالي عدد الغيابات:</label>
+                        <input type="number" id="totalAbsences" value="3" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label>تفاصيل الغيابات:</label>
+                        
+                        <div class="absence-item">
+                            <div class="absence-date">📅 2024-10-15</div>
+                            <div class="absence-reason">السبب: مرض مع تقديم شهادة طبية</div>
+                        </div>
+
+                        <div class="absence-item">
+                            <div class="absence-date">📅 2024-10-08</div>
+                            <div class="absence-reason">السبب: ظروف عائلية</div>
+                        </div>
+
+                        <div class="absence-item">
+                            <div class="absence-date">📅 2024-09-25</div>
+                            <div class="absence-reason">السبب: مشاركة في فعالية جامعية</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newAbsence">إضافة غياب جديد:</label>
+                        <div class="form-row">
+                            <input type="date" id="newAbsenceDate" placeholder="تاريخ الغياب">
+                            <input type="text" id="newAbsenceReason" placeholder="سبب الغياب">
+                        </div>
+                        <button class="add-achievement" style="background: #e74c3c;">+ إضافة غياب</button>
+                    </div>
+                </div>
+
+                <!-- قسم الملاحظات -->
+                <div class="form-section">
+                    <h3 class="section-title">ملاحظات إضافية</h3>
+                    
+                    <div class="form-group">
+                        <label for="notes">ملاحظات:</label>
+                        <textarea id="notes" placeholder="أي ملاحظات إضافية أو معلومات مهمة..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">💾 حفظ البيانات</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
